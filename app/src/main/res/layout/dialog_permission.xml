@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:background="@android:color/transparent"
+android:orientation="vertical"
+android:padding="0dp">
+
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:background="@drawable/dialog_bg_round"
+android:orientation="vertical"
+android:padding="24dp">
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:gravity="left"
+android:text="@string/permissions_popup_title"
+android:textSize="18sp"
+android:textStyle="bold"
+android:layout_marginBottom="3dp" />
+<View
+android:layout_width="match_parent"
+android:layout_height="0.5dp"
+android:background="#33FFFFFF" />
+
+<!-- 相机权限 -->
+<LinearLayout
+android:id="@+id/item_camera"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:orientation="horizontal"
+android:gravity="center_vertical">
+
+<LinearLayout
+android:layout_width="0dp"
+android:layout_height="wrap_content"
+android:layout_weight="1"
+android:orientation="vertical"
+android:paddingVertical="10dp">
+
+<TextView
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="@string/permissions_popup_camera_title"
+android:textSize="14sp"
+android:textStyle="bold" />
+
+<TextView
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="@string/permissions_popup_camera_description"
+android:textSize="12sp"
+android:layout_marginTop="2dp" />
+</LinearLayout>
+
+<Button
+android:id="@+id/btn_camera"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:minHeight="0dp"
+android:textAllCaps="false"
+android:text="@string/permissions_popup_button_setting"
+android:textSize="14sp"
+android:textStyle="bold" />
+
+</LinearLayout>
+
+<!-- 通知权限 -->
+<LinearLayout
+android:id="@+id/item_notification"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:orientation="horizontal"
+android:layout_marginTop="12dp"
+android:gravity="center_vertical">
+
+<LinearLayout
+android:layout_width="0dp"
+android:layout_height="wrap_content"
+android:layout_weight="1"
+android:orientation="vertical"
+android:paddingVertical="10dp">
+
+<TextView
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="@string/permissions_popup_notification_title"
+android:textSize="14sp"
+android:textStyle="bold" />
+
+<TextView
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="@string/permissions_popup_notification_description"
+android:textSize="12sp"
+android:layout_marginTop="2dp" />
+</LinearLayout>
+
+<Button
+android:id="@+id/btn_notification"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:minHeight="0dp"
+android:textAllCaps="false"
+android:text="@string/permissions_popup_button_setting"
+android:textSize="14sp"
+android:textStyle="bold" />
+
+</LinearLayout>
+
+<!-- 退出按钮 -->
+<Button
+android:id="@+id/btn_exit"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:textAllCaps="false"
+android:text="@string/permissions_popup_button_exit"
+android:layout_marginTop="20dp"
+android:textSize="14sp"
+android:textStyle="bold" />
+
+</LinearLayout>
+</LinearLayout>

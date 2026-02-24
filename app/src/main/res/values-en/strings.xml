@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LiuLight</string>
+    <string name="flight_open">Open</string>
+    <string name="flight_blink">Blink</string>
+    <string name="flight_pause">Pause</string>
+    <string name="about_soft">About Soft</string>
+    <string name="support_author">Support Me</string>
+	<string name="setting">Setting</string>
+	
+	<string name="permissions_popup_title">Insufficient Permissions</string>
+	<string name="permissions_popup_content">The app requires camera (flashlight) and notification (vibration) permissions to run properly. Please go to the settings page to enable the permissions.</string>
+	<string name="permissions_popup_button_exit">Exit</string>
+	<string name="permissions_popup_button_setting">Setting</string>
+	<string name="permissions_popup_camera_title">Camera Permission</string>
+	<string name="permissions_popup_camera_description">for the flash</string>
+	<string name="permissions_popup_notification_title">Notification Permission</string>
+	<string name="permissions_popup_notification_description">for vibration notifications</string>
+	
+	<string name="toast_flight_no_device">The device has no flashlight!</string>
+	<string name="toast_flight_open">The flashlight is on!</string>
+	<string name="toast_flight_blink">The flashlight is blinking!</string>
+	<string name="toast_flight_pause">The flashlight has paused!</string>
+	
+    <!-- 语言设置相关 -->
+	<string name="title_setting">Setting</string>
+	<string name="language_setting">Language Setting</string>
+	<string name="chinese">Chinese</string>
+	<string name="english">English</string>
+	
+	<!-- 关于软件 -->
+	<string name="app_background_title">1. Project Background</string>
+	<string name="app_background">&#8194;&#8194;The original idea was to make a handy, ad-free, easy-to-use flashlight tool for my family. But when you have to handle everything alone, progress slows down and it takes much more time than expected. The features I had in mind, like a light sensor and voice-controlled lighting, just don\'t have the time to be implemented.</string>
+	
+	<string name="app_version_function_title">2. Software Version and Functions</string>
+	<string name="app_version_function">&#8194;&#8194;The Little Orange Lantern is currently in its first version. Its main functions include keeping the flashlight on, turning it off, and making it flash. It supports switching functions by clicking buttons or sliding the page, and also supports both Chinese and English. When you exit and use it again, it can resume the last used state.</string>
+	
+	<string name="app_progress_title">3. Software Design, Development and Testing</string>
+	<string name="app_progress">&#8194;&#8194;The interface and icon designs drew on AI ideas, then were created using Photoshop to produce images and icons. The development language used is Java; code writing was assisted by AI, while integration and debugging were done by myself. Of course, software testing also falls to me.</string>
+	
+	<string name="app_question_contact_title">4. Problem Feedback and Contact Information</string>
+	<string name="app_question_contact">&#8194;&#8194;The APK was compiled under arm64-v8a, and there weren\'t many mobile phones available to test its compatibility. So if there are any issues, please reach out to me through the following methods...</string>
+	
+	<string name="app_code_resource_title">5. Open Source and Access to Source Code</string>
+	<string name="app_code_resource">&#8194;&#8194;The project is open-source. If you need to obtain the source code for DIY, you can get the resources through the following link:</string>	
+	
+	<string name="app_info">&#8194;&#8194;The Little Orange Lantern is currently in its first version. Its main functions include keeping the flashlight on, turning it off, and making it flicker. It supports switching functions by clicking buttons or sliding the page, and also supports both Chinese and English. When you exit and use it again, it can resume the last used state.</string>
+	<string name="app_design">&#8194;&#8194;The software code was written with AI assistance, but the integration and debugging were done by myself. The interface and icon designs drew on AI ideas, which I then created using Photoshop to produce the images and icons. Of course, the software testing also fell to me alone.My original intention was to make a user-friendly, ad-free flashlight app for my dad and mom. But when you have to do everything by yourself, progress slows down and it takes so much more time. There are features I wanted to include, like a light sensor and voice-controlled lighting, but I just didn’t have the time to implement them. The APK was compiled for arm64-v8a, and I only had a few phones to test compatibility with. So if you run into any issues, please reach out to me through the following methods...</string>
+	
+	<!-- 支持我 -->
+	<string name="support_text">With your support, the little orange lantern will shine farther...</string>
+	
+	<!-- 退出 -->
+	<string name="app_exit">Exit</string>
+	
+</resources>

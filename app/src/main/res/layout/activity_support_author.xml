@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent"
+    android:orientation="vertical">
+
+    <!-- 顶部标题栏（含返回按钮） -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@color/color_light_gray">
+
+        <!-- 左侧返回按钮（⟨ + 上下水平居中，优化点击区域） -->
+        <TextView
+            android:id="@+id/tv_support_back"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:paddingHorizontal="20dp"
+            android:paddingVertical="10dp"
+            android:gravity="center"
+            android:text="く"
+            android:textColor="@color/text_color_white"
+            android:textSize="18sp"
+            android:layout_alignParentLeft="true"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackgroundBorderless" />
+
+        <!-- 标题文字：上下+水平居中 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_centerHorizontal="true"
+            android:gravity="center"
+            android:text="@string/support_author"
+            android:textColor="@color/text_color_white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+    </RelativeLayout>
+
+<!-- 内容滚动区 -->
+<ScrollView
+android:background="@android:color/transparent"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:scrollbars="none"
+android:fadeScrollbars="true"
+android:overScrollMode="never">
+
+<LinearLayout
+android:background="@android:color/transparent"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:orientation="vertical">
+
+<LinearLayout
+android:background="@android:color/transparent"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:orientation="vertical"
+android:layout_marginLeft="20dp"
+android:layout_marginTop="30dp"
+android:layout_marginRight="20dp"
+android:layout_marginBottom="30dp">
+
+<TextView
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="@string/support_text"
+android:textColor="@color/text_color_white"
+android:lineSpacingExtra="4dp"
+android:lineSpacingMultiplier="1.2"
+android:textSize="16sp"/>
+
+</LinearLayout>
+
+
+<RelativeLayout
+android:id="@+id/qrcode_content"
+android:background="@android:color/transparent"
+android:layout_width="match_parent"
+android:layout_height="wrap_content">
+
+<ImageView
+android:id="@+id/iv_qr"
+android:layout_width="280dp"
+android:layout_height="280dp"
+android:layout_centerInParent="true"/>
+
+</RelativeLayout>
+
+
+
+</LinearLayout>
+
+</ScrollView>
+
+</LinearLayout>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 窗口背景色 -->
+    <color name="window_bg">#FF424242</color>
+    <!-- 状态栏颜色 -->
+    <color name="status_bar_bg">#FF666666</color>
+    <!-- 全局文字颜色 -->
+    <color name="text_color_white">#FFFFFFFF</color>
+    <!-- 主题主色调 -->
+    <color name="color_primary">#FF424242</color>
+    <!-- 主题强调色 -->
+    <color name="color_accent">#FFFFFFFF</color>
+    <!-- 底部操作栏颜色 -->
+    <color name="bottom_bar_bg">#FF424242</color>
+	
+	<!-- 表面相关 -->
+    <color name="surface">#FF424242</color> <!-- 底部操作背景 -->
+    <color name="surface_variant">#FF424242</color>
+    <color name="on_surface">#FFFFFFFF</color>           <!-- 表面上的文字 -->
+	
+	<color name="color_light_gray">#FF666666</color>
+	<color name="color_middle_gray">#FF4D4D4D</color>
+	<color name="color_deep_gray">#FF424242</color>
+	
+	<!-- 按钮按压态颜色 -->
+    <color name="btn_pressed">#FF666666</color>
+	
+	<!-- 按钮状态颜色 -->	
+	<color name="icon_inactive">#B0B0B0</color>
+	<color name="icon_active">#0056B3</color>
+	
+	<color name="btn_text_normal">#FFFFFFFF</color>
+	<color name="btn_text_active">#FF00FF00</color>
+	
+	<color name="white">#FFFFFFFF</color>
+	<color name="blue">#FF07C160</color>
+</resources>

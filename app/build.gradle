@@ -1,0 +1,83 @@
+plugins {
+    id 'com.android.application'
+}
+
+// 读取 strings.xml 里的 app_name（离线、不联网）
+def getAppNameFromStrings() {
+    try {
+        def stringsFile = file("src/main/res/values/strings.xml")
+        def parser = new XmlSlurper(false, false)
+        parser.setFeature("http://apache.org/xml/features/nonvalidating/load-external-dtd", false)
+        def xml = parser.parse(stringsFile)
+        return xml.string.find { it.@name == "app_name" }.text()
+    } catch (Exception e) {
+        return "小桔灯" // 解析失败默认名
+    }
+}
+
+android {
+    compileSdk 31
+
+    defaultConfig {
+        applicationId "com.app.liulight"
+        minSdk 22
+        targetSdk 31
+        versionCode 1
+        versionName "1.0"
+    }
+	
+	// 👇 自动签名配置（关键）
+    signingConfigs {
+        release {
+            // 👇 这里换成你自己的签名文件信息
+            storeFile file("liux.jks")
+            storePassword ""
+            keyAlias "LX"
+            keyPassword ""
+        }
+     }
+
+    buildTypes {
+        release {
+			// 启用自动签名
+            signingConfig signingConfigs.release
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+	
+	// 👇 改名逻辑（AGP 7.x 兼容写法）
+	applicationVariants.all { variant ->
+		variant.outputs.all { output ->
+			def appName = getAppNameFromStrings()
+			def verName = variant.versionName
+			def verCode = variant.versionCode
+			def buildType = variant.buildType.name
+			def time = new Date().format("yyyyMMdd_HHmmss")
+			// 最终文件名（可自己改格式）
+			def newApkName = "${appName}_v${verName}_${verCode}_${buildType}_${time}.apk"
+			// AGP 7.x 专用写法
+			if (output instanceof com.android.build.gradle.internal.api.BaseVariantOutputImpl) {
+				output.outputFileName = newApkName
+			}
+		}
+	}
+}
+
+dependencies {
+	// NOTE: CodeAssist does NOT support adding dependencies here, 
+	// use the library manager instead
+	implementation 'androidx.core:core:1.12.0'
+	implementation 'androidx.appcompat:appcompat:1.6.1'
+	implementation 'androidx.fragment:fragment:1.6.2'   // 👈 关键！提供 FragmentStateAdapter
+	implementation 'androidx.viewpager2:viewpager2:1.0.0'
+	// ZXing 二维码库
+	implementation files('libs/core-3.5.3.jar') // 本地 JAR
+    implementation files('libs/zxing-android-embedded-4.3.0.aar') // 本地 AAR
+	implementation files('libs/zxing-1.9.8.aar') // 本地zxing view
+    implementation files('libs/javase-3.5.3.jar')  // 本地 JavaSE 扩展
+}

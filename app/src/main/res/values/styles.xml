@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 深灰色系弹窗主题 -->
+    <style name="DarkGrayDialogTheme" parent="Theme.AppCompat.Dialog.Alert">
+        <!-- 弹窗背景色 -->
+        <item name="android:windowBackground">@drawable/dialog_gray_bg</item>
+        <!-- 标题文字颜色 -->
+        <item name="android:textColorPrimary">@color/text_color_white</item>
+        <!-- 内容文字颜色 -->
+        <item name="android:textColorSecondary">@color/text_color_white</item>
+        <!-- 按钮文字颜色 -->
+        <item name="colorAccent">@color/text_color_white</item>
+    </style>
+</resources>

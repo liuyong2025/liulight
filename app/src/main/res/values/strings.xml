@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">小桔灯</string>
+    <string name="flight_open">打开</string>
+    <string name="flight_blink">闪烁</string>
+    <string name="flight_pause">暂停</string>
+    <string name="about_soft">关于软件</string>
+    <string name="support_author">支持我</string>
+	<string name="setting">设置</string>
+
+	<string name="permissions_popup_title">权限不足</string>
+	<string name="permissions_popup_content">应用需要摄像头(闪光灯）、通知（振动）权限才能正常运行，请前往设置页面开启权限</string>
+	<string name="permissions_popup_button_exit">退出</string>
+	<string name="permissions_popup_button_setting">去设置</string>
+	<string name="permissions_popup_camera_title">摄像头权限</string>
+	<string name="permissions_popup_camera_description">用于闪光灯</string>
+	<string name="permissions_popup_notification_title">通知权限</string>
+	<string name="permissions_popup_notification_description">用于振动通知</string>	
+	
+	<string name="toast_flight_no_device">设备无手电筒！</string>
+	<string name="toast_flight_open">手电筒已打开！</string>
+	<string name="toast_flight_blink">手电筒闪烁中！</string>
+	<string name="toast_flight_pause">手电筒已暂停！</string>
+	
+    <!-- 语言设置相关 -->
+	<string name="title_setting">设置</string>
+	<string name="language_setting">语言设置</string>
+	<string name="chinese">中文</string>
+	<string name="english">英文</string>
+	
+	<!-- 关于软件 -->
+	<string name="app_background_title">1、项目背景</string>
+	<string name="app_background">&#8195;&#8195;出发点是给家里人做一个好用，没有广告、易用的手电筒，但一个人啥都做的时候后，脚步就慢了，花的时间就多了；想着的需求，光线传感器和语音控制灯的功能也没有时间实现了。</string>
+	
+	<string name="app_version_function_title">2、软件版本及功能</string>
+	<string name="app_version_function">&#8195;&#8195;小桔灯当前为第一个版本，主要功能是手电筒常亮、关闭和闪烁，支持点击按钮或滑动页面切换功能，支持中英文，退出后再次使用可恢复至上次使用状态。</string>
+	
+	<string name="app_progress_title">3、软件设计、开发及测试</string>
+	<string name="app_progress">&#8195;&#8195;界面及图标设计借助了AI创意，然后使用Photoshop设计，输出图片和图标；开发语言使用Java，代码编写借助了AI辅助，整合和调试靠自己；当然软件测试也得自己来。</string>
+	
+	<string name="app_question_contact_title">4、问题反馈及联系方式</string>
+	<string name="app_question_contact">&#8195;&#8195;apk是在arm64-v8a下编译的，没有几台手机测兼容性；所以有啥问题还是通过下面的方式找我吧……</string>
+	
+	<string name="app_code_resource_title">5、开源及源代码获取</string>
+	<string name="app_code_resource">&#8195;&#8195;项目开源，如需获取源代码DIY，可通过如下链接获取资源：</string>
+	<!-- 支持我 -->
+	<string name="support_text">有你的支持，小桔灯会照得更远……</string>
+	
+	<!-- 退出 -->
+	<string name="app_exit">退出</string>
+	
+	
+</resources>

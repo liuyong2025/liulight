@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+	<!-- 背景图，全屏 + 居中裁剪 -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+		android:layout_marginBottom="60dp"
+		android:src="@drawable/bg_logo"/>
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/viewPager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/bottomBar" />
+	
+	<!-- 顶部标题栏（确保标题居中+更多按钮显示） -->
+<LinearLayout
+    android:id="@+id/titleBar"
+    android:layout_width="match_parent"
+    android:layout_height="50dp"
+    android:background="@android:color/transparent"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingHorizontal="16dp"
+    android:layout_alignParentTop="true">
+
+    <!-- 左占位：占1份宽度，强制0dp -->
+    <View
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1" />
+
+    <!-- 标题文字：居中显示 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="@color/text_color_white"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+    <!-- 右占位：占1份宽度，强制0dp -->
+    <View
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1" />
+
+    <!-- 更多按钮：调整尺寸，确保“︙”显示 -->
+    <TextView
+        android:id="@+id/btnMore"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:background="@android:color/transparent"
+        android:text="︙"
+        android:textColor="@color/text_color_white"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:paddingHorizontal="8dp"
+        android:clickable="true"
+        android:focusable="true" 
+		android:textStyle="bold" />
+</LinearLayout>
+
+    <!-- 透明悬浮底部栏 -->
+    <LinearLayout
+        android:id="@+id/bottomBar"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_alignParentBottom="true"
+        android:background="@drawable/border_top_only"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <LinearLayout
+            android:id="@+id/btnOpen"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+			android:background="@android:color/transparent"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:id="@+id/ivOpen"
+				android:background="@android:color/transparent"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_open_normal" />
+
+            <TextView
+                android:id="@+id/tvOpen"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+				android:background="@android:color/transparent"
+                android:text="@string/flight_open"
+                android:textSize="12sp"
+                android:textColor="@color/btn_text_normal" />
+        </LinearLayout>
+		
+		<LinearLayout
+            android:id="@+id/btnPause"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+			android:background="@android:color/transparent"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:id="@+id/ivPause"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+				android:background="@android:color/transparent"
+                android:src="@drawable/ic_pause_normal" />
+
+            <TextView
+                android:id="@+id/tvPause"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+				android:background="@android:color/transparent"
+                android:text="@string/flight_pause"
+                android:textSize="12sp"
+                android:textColor="@color/btn_text_normal" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/btnBlink"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+			android:background="@android:color/transparent"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:id="@+id/ivBlink"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+				android:background="@android:color/transparent"
+                android:src="@drawable/ic_blink_normal" />
+
+            <TextView
+                android:id="@+id/tvBlink"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+				android:background="@android:color/transparent"
+                android:text="@string/flight_blink"
+                android:textSize="12sp"
+                android:textColor="@color/btn_text_normal" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</RelativeLayout>

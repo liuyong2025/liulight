@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.MyAndroidXApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- 主题颜色 -->
+        <item name="colorPrimary">@color/color_primary</item>
+        <item name="colorPrimaryDark">@color/color_primary</item>
+        <item name="colorAccent">@color/color_accent</item>
+
+        <!-- 窗口背景 -->
+        <item name="android:windowBackground">@color/window_bg</item>
+        <!-- 状态栏颜色 -->
+        <item name="android:statusBarColor">@color/status_bar_bg</item>
+        <!-- 状态栏文字白色（API 23+） -->
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+
+        <!-- 全局文字颜色 -->
+        <item name="android:textColor">@color/text_color_white</item>
+
+        <!-- 底部操作栏（NavigationBar）颜色 -->
+        <item name="android:navigationBarColor">@color/bottom_bar_bg</item>
+        <!-- 底部导航栏图标文字浅色模式（API 26+） -->
+        <item name="android:windowLightNavigationBar" tools:targetApi="o">false</item>
+		
+		<!-- 其他颜色配置 -->
+    	<item name="colorSurface">@color/surface</item>
+    	<item name="colorOnSurface">@color/on_surface</item>
+    </style>
+</resources>

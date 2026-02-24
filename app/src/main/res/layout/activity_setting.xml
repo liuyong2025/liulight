@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent"
+    android:orientation="vertical">
+
+    <!-- 顶部标题栏（含返回按钮） -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@color/color_light_gray">
+
+        <!-- 左侧返回按钮（⟨ + 上下水平居中，优化点击区域） -->
+        <TextView
+            android:id="@+id/tv_setting_back"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:paddingHorizontal="20dp"
+            android:paddingVertical="10dp"
+            android:gravity="center"
+            android:text="く"
+            android:textColor="@color/text_color_white"
+            android:textSize="18sp"
+            android:layout_alignParentLeft="true"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackgroundBorderless" />
+
+        <!-- 标题文字：上下+水平居中 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_centerHorizontal="true"
+            android:gravity="center"
+            android:text="@string/setting"
+            android:textColor="@color/text_color_white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+    </RelativeLayout>
+
+<!-- 内容滚动区 -->
+<ScrollView
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:scrollbars="none"
+android:fadeScrollbars="true"
+android:overScrollMode="never">
+
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:orientation="vertical">
+
+<!-- ====================== 纯 RelativeLayout 设置项 ====================== -->
+<RelativeLayout
+android:id="@+id/item_language"
+android:layout_width="match_parent"
+android:layout_height="50dp"
+android:background="@drawable/bg_setting_item"
+android:clickable="true"
+android:paddingHorizontal="16dp">
+
+<TextView
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:layout_centerVertical="true"
+android:text="@string/language_setting"
+android:textColor="@color/text_color_white"
+android:textSize="14sp"
+android:textStyle="bold" />
+
+</RelativeLayout>
+
+<View
+android:layout_width="match_parent"
+android:layout_height="0.5dp"
+android:background="#33FFFFFF" />
+<!-- 语言单选组：水平一行显示 -->
+<RadioGroup
+    android:id="@+id/rg_language"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_horizontal"
+    android:orientation="horizontal"
+    android:layout_marginTop="5dp">
+
+    <!-- 中文 -->
+    <RadioButton
+        android:id="@+id/rb_cn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/chinese"
+        android:textColor="@color/text_color_white"
+        android:textSize="14sp" 
+		android:scaleX="0.8"
+    	android:scaleY="0.8"/>
+
+    <!-- 英文 -->
+    <RadioButton
+        android:id="@+id/rb_en"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="40dp"
+        android:text="@string/english"
+        android:textColor="@color/text_color_white"
+        android:textSize="14sp" 
+		android:scaleX="0.8"
+    	android:scaleY="0.8"/>
+
+</RadioGroup>
+<!-- ======================================================================= -->
+
+<!-- 以后加其他设置项，直接复制上面这一块即可 -->
+
+</LinearLayout>
+
+</ScrollView>
+
+</LinearLayout>

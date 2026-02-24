@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list xmlns:android="http://schemas.android.com/apk/res/android"
+android:oneshot="false">
+<!-- false：循环播放，true：只播放一次 -->
+<!-- 帧1：显示图片1，持续300ms -->
+<item
+android:drawable="@drawable/bg_light_on"
+android:duration="500" />
+<!-- 帧2：显示图片2，持续300ms -->
+<item
+android:drawable="@drawable/bg_light_off"
+android:duration="500" />
+</animation-list>
